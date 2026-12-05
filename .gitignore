@@ -1,0 +1,22 @@
+# Entorno virtual
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Datos de investigación
+data/
+
+# Resultados pendientes de revisar
+results/
+
+# Configuración local
+.env
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
